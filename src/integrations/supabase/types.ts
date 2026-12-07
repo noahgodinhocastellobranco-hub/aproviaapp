@@ -24,6 +24,7 @@ export type Database = {
           tipo: string
           titulo: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           created_at?: string
@@ -55,6 +56,7 @@ export type Database = {
           is_premium: boolean
           nome: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string | null
@@ -88,6 +90,7 @@ export type Database = {
           total_questoes: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           acertos: number
           area: string
@@ -123,6 +126,7 @@ export type Database = {
           tema: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           competencia_1?: number | null
           competencia_2?: number | null
@@ -158,6 +162,7 @@ export type Database = {
           minutos: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           data?: string | null
@@ -184,6 +189,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           actions_count?: number
           created_at?: string | null
@@ -207,6 +213,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -235,6 +242,7 @@ export type Database = {
           transacao_id: string | null
           valor: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email_cliente?: string | null
@@ -274,6 +282,7 @@ export type Database = {
           used_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
